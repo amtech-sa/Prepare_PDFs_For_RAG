@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "run prepare_pdfs_for_rag",
+			"type": "shell",
+			"command": "${workspaceFolder}/.venv/Scripts/python.exe",
+			"args": [
+				"prepare_pdfs_for_rag.py"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
