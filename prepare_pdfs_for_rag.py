@@ -12,7 +12,7 @@ from PIL import Image
 # Define the root folder containing the legal documents
 ROOT_FOLDER = Path(r"D:\AMTech\Adel-AI\Law Docs\Offiical\هيئة الخبراء مجلس الوزراء")
 OUTPUT_FOLDER = Path("processed_texts")
-OCR_LANG = os.getenv("OCR_LANG", "ara+eng")
+OCR_LANG = os.getenv("OCR_LANG", "ara")
 OCR_CONFIG = os.getenv("OCR_CONFIG", "--psm 6")
 _TESSERACT_CMD_ENV = os.getenv("TESSERACT_CMD")
 
